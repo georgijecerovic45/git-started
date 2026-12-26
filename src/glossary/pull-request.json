@@ -1,0 +1,5 @@
+{
+  "term": "pull request",
+  "meaning": "A request to merge the changes on your branch into another branch, usually main. Teammates can review and discuss the change before it is merged.",
+  "example": "gh pr create --fill"
+}
